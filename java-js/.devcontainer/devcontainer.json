@@ -41,6 +41,7 @@
 	// Share the host session bus so secret-tool can access the host Secret Service.
 	"mounts": [
 		"source=${localEnv:XDG_RUNTIME_DIR}/bus,target=/run/host-services/dbus,type=bind",
+		"source=pi-agent-home,target=/home/vscode/.pi/agent,type=volume"
 		// "source=${localEnv:HOME}/.pi/agent,target=/home/vscode/.pi/agent,type=bind,consistency=cached"
 	],
 					
