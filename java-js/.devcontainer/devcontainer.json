@@ -55,6 +55,10 @@
 		"DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/host-services/dbus",
 	    "TZ": "Europe/Brussels"
 	},
+	
+	"remoteEnv": {
+        "PI_CLIPBOARD_OSC52": "1"
+	},
 				
 	"remoteUser": "vscode",
 	"updateRemoteUserUID": true,
