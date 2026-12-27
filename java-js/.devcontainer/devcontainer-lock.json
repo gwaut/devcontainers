@@ -1,0 +1,56 @@
+{
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2.7.2": {
+      "version": "2.7.2",
+      "resolved": "ghcr.io/devcontainers/features/common-utils@sha256:08e5a6ad4b672301c2010944217aeea4f428a87f4349d9bbf8bc97211238674b",
+      "integrity": "sha256:08e5a6ad4b672301c2010944217aeea4f428a87f4349d9bbf8bc97211238674b"
+    },
+    "ghcr.io/devcontainers/features/copilot-cli:1.1.4": {
+      "version": "1.1.4",
+      "resolved": "ghcr.io/devcontainers/features/copilot-cli@sha256:1e452b4a7a792590a580b0faf067dceb1d2f98c0dd3b71917f812c03c95262b0",
+      "integrity": "sha256:1e452b4a7a792590a580b0faf067dceb1d2f98c0dd3b71917f812c03c95262b0"
+    },
+    "ghcr.io/devcontainers/features/docker-in-docker:4.1.4": {
+      "version": "4.1.4",
+      "resolved": "ghcr.io/devcontainers/features/docker-in-docker@sha256:c3202a8024b7ccf5248b65c5574b5217149c77a1bec458e463ddb832a55362eb",
+      "integrity": "sha256:c3202a8024b7ccf5248b65c5574b5217149c77a1bec458e463ddb832a55362eb"
+    },
+    "ghcr.io/devcontainers/features/java:1.8.3": {
+      "version": "1.8.3",
+      "resolved": "ghcr.io/devcontainers/features/java@sha256:61a839211feda1e2a1f10646648a948e733e4d98d770f3a4b6698a3c5fc92abe",
+      "integrity": "sha256:61a839211feda1e2a1f10646648a948e733e4d98d770f3a4b6698a3c5fc92abe"
+    },
+    "ghcr.io/gwaut/devcontainers-features/pi-coding-agent:0.0.3": {
+      "version": "0.0.3",
+      "resolved": "ghcr.io/gwaut/devcontainers-features/pi-coding-agent@sha256:536d7c96720f6b187d7763bf5f4aece4302f82219534864f86fd587554c8629b",
+      "integrity": "sha256:536d7c96720f6b187d7763bf5f4aece4302f82219534864f86fd587554c8629b",
+      "dependsOn": [
+        "ghcr.io/gwaut/devcontainers-features/volta:latest"
+      ]
+    },
+    "ghcr.io/gwaut/devcontainers-features/uv:latest": {
+      "version": "0.0.1",
+      "resolved": "ghcr.io/gwaut/devcontainers-features/uv@sha256:b8f501dbe62d2bef3f6f3e93797cfdac92eda33ca4a787277c22ec08e98f0837",
+      "integrity": "sha256:b8f501dbe62d2bef3f6f3e93797cfdac92eda33ca4a787277c22ec08e98f0837",
+      "dependsOn": [
+        "ghcr.io/devcontainers/features/common-utils:2"
+      ]
+    },
+    "ghcr.io/gwaut/devcontainers-features/volta:0.0.2": {
+      "version": "0.0.2",
+      "resolved": "ghcr.io/gwaut/devcontainers-features/volta@sha256:ca0a7172ecb2cbb803439c2ef1f5b0555eb067f8cdd8fd6e2546ae5c7805ed56",
+      "integrity": "sha256:ca0a7172ecb2cbb803439c2ef1f5b0555eb067f8cdd8fd6e2546ae5c7805ed56",
+      "dependsOn": [
+        "ghcr.io/devcontainers/features/common-utils:2"
+      ]
+    },
+    "ghcr.io/gwaut/devcontainers-features/volta:latest": {
+      "version": "0.0.2",
+      "resolved": "ghcr.io/gwaut/devcontainers-features/volta@sha256:ca0a7172ecb2cbb803439c2ef1f5b0555eb067f8cdd8fd6e2546ae5c7805ed56",
+      "integrity": "sha256:ca0a7172ecb2cbb803439c2ef1f5b0555eb067f8cdd8fd6e2546ae5c7805ed56",
+      "dependsOn": [
+        "ghcr.io/devcontainers/features/common-utils:2"
+      ]
+    }
+  }
+}
