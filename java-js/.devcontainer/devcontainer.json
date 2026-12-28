@@ -29,14 +29,13 @@
 	// "forwardPorts": [],
 
 	
-	// "customizations": {
-	//   "vscode": {
-	//     "extensions": [
-	//       "GitHub.copilot",
-	//       "GitHub.copilot-chat"
-	//     ]
-	//   }
-	// },
+	"customizations": {
+	  "vscode": {
+	    "extensions": [
+			"m4riok.pi-ide-bridge-vscode"
+	    ]
+	  }
+	},
 				
 	// Share the host session bus so secret-tool can access the host Secret Service.
 	"mounts": [
